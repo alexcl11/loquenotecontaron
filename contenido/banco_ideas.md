@@ -75,7 +75,7 @@ Estado: `PUBLICADO <fecha>` · `PROGRAMADO <fecha>` · `PENDIENTE`. El veredicto
 | 58 | Hogar | Las ventanas empañadas por la mañana son normales y no importan | Mito (EPA: humedad recomendada en casa 30–50 %; Gobierno Vasco: el vaho en cristales fríos genera hongos y mohos) | EPA, Gobierno Vasco, OCU | PROGRAMADO 2026-11-26 | — |
 | 59 | Electrodomésticos | La secadora es un lujo carísimo | Depende (a verificar con kWh por ciclo) | OCU, IDAE | PENDIENTE | 2 |
 | 60 | Factura | El mercado libre siempre es más barato que el PVPC | Depende | CNMC | PENDIENTE (revisado 2026-11-27: es el mismo mito que el #38, publicado el 23/11, con los mismos datos de la OCU; esperar a datos nuevos) | 6 |
-| 61 | Factura | Si cambias de compañía de luz, te quedas sin suministro unos días | Mito | CNMC | PENDIENTE | 2 |
+| 61 | Factura | Si cambias de compañía de luz, te quedas sin suministro unos días | Mito (OCU 12/06/2026: máx. 10 días hábiles, antes 21; CNMC: gratis, lo tramita la nueva; Selectra: la actual sigue suministrando hasta el cambio) | CNMC, OCU, Selectra | EN CURSO 2026-12-02 | 2 |
 | 62 | Factura | Los fines de semana toda la luz es más barata | Depende (según tarifa y periodos) | CNMC | PENDIENTE | 2 |
 | 63 | Factura | El bono social eléctrico es solo para quien no trabaja | Mito (a verificar requisitos vigentes) | Ministerio para la Transición Ecológica, CNMC | PENDIENTE | 3 |
 | 64 | Cocina | Las sobras de Navidad aguantan una semana en la nevera | Mito (USDA FSIS y Clínica Mayo: 3 o 4 días; congeladas 3 o 4 meses) | USDA FSIS, Clínica Mayo | PROGRAMADO 2026-11-21 | — |
