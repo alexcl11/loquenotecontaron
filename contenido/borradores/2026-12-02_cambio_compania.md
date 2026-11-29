@@ -28,3 +28,6 @@ Cocina en los últimos 6 (26/11–1/12): 27, 28 y 1/12 → 3, regla cumplida. Me
 
 ## Veredicto
 Mito. No hay corte: sigues con la compañía de antes hasta el día del cambio. Dato único: máximo 10 días hábiles (antes 21), OCU. Gratis y lo tramita la nueva (CNMC).
+
+## Metricool
+- Programado 2026-12-02 18:00 (IG Reel + TikTok + YouTube Short): https://app.metricool.com/planner/calendar?blogId=7574060&openWithPostUuid=9181319724903120898
