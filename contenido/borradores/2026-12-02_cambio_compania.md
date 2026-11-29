@@ -3,7 +3,7 @@
 - Tema: «Si cambio de compañía de luz me quedo unos días sin suministro». Mito: la luz no se corta; la compañía actual te sigue suministrando hasta el día del cambio, que ahora tiene un máximo de 10 días hábiles.
 - Bloque: Factura
 - Formato: A (el anterior, 1/12, fue B)
-- Estado: GUION
+- Estado: ESCENAS
 
 ## Elección del tema
 Cocina en los últimos 6 (26/11–1/12): 27, 28 y 1/12 → 3, regla cumplida. Menor Prio pendiente = 2: #10, 53, 54, 55, 57, 59, 61, 62, 66. Los 2 anteriores fueron Energía (30/11) y Cocina (1/12), así que se descartan #10, 53, 54, 55 (Energía) y #66 (Cocina). Entre #57, 59, 61, 62 se elige #61 (Factura, dinero directo y regla nueva de 2026). PENDIENTE con Prio ≤ 4: 19 (≥ 14, no hace falta ampliar el banco).
