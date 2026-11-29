@@ -1673,3 +1673,35 @@ V['41_marisco_mesa']=[
       scene=[_mrf(),dict(type='bubble',q='¿Mesa 🍤 o nevera ❄️?',y=1020),dict(type='pill',text='TE LEO EN COMENTARIOS 👇',y=1430,at='leo',color='blue')]),
 ]
 FMT['41_marisco_mesa']='B'
+
+_ccf=lambda:dict(type='illus',name='cc_fondo')
+V['42_cambio_compania']=[
+ dict(say="¿Miedo a quedarte sin luz si cambias de compañía? Ese miedo lo pagas en la factura.",
+      kw=["Miedo","luz","factura."],
+      scene=[dict(type='illus',name='cc_gancho',marks=dict(mie='Miedo',osc='luz',pag='pagas')),
+             dict(type='stamp',text='✕  LO PAGAS EN LA FACTURA',y=1450,at='pagas',size=56)]),
+ dict(say="¿Tú te has cambiado alguna vez? Dímelo abajo.",
+      kw=["cambiado","vez?","abajo."],
+      scene=[dict(type='illus',name='cc_pregunta',marks=dict(cam='cambiado',q='Dímelo')),
+             dict(type='pill',text='¿TE HAS CAMBIADO ALGUNA VEZ?',y=640,color='amber',size=40),
+             dict(type='pill',text='DÍMELO EN COMENTARIOS 👇',y=1440,at='Dímelo',color='blue')]),
+ dict(say="Según la OCU, con el reglamento nuevo de este año, el cambio se hace en diez días hábiles como máximo… antes eran veintiuno.",
+      show="Según la OCU, con el reglamento nuevo de este año, el cambio se hace en 10 días hábiles como máximo… antes eran 21.",
+      kw=["reglamento","10","máximo…"],
+      scene=[dict(type='illus',name='cc_fuente',marks=dict(reg='reglamento',die='10',ant='antes')),
+             dict(type='badge',name='OCU',full='Organización de Consumidores y Usuarios',flag='🇪🇸',y=720),
+             dict(type='stat',value='10 días',label='hábiles como máximo',y=1390,at='10',color='green',size=120)],pause=0.3),
+ dict(say="Y mientras, no te cortan la luz: tu compañía de siempre te la sigue dando… hasta el día del cambio.",
+      kw=["cortan","sigue","cambio."],
+      scene=[dict(type='illus',name='cc_luz',marks=dict(cor='cortan',sig='sigue',dia='día',cam='cambio'))]),
+ dict(say="El contador y los cables son los mismos. Solo cambia quién te manda la factura.",
+      kw=["contador","mismos.","factura."],
+      scene=[dict(type='illus',name='cc_contador',marks=dict(con='contador',cab='cables',mis='mismos',qui='quién',fac='factura'))]),
+ dict(say="Lo tramita la nueva compañía, y es gratis: ni llamas a la antigua, ni pides la baja.",
+      kw=["tramita","gratis:","baja."],
+      scene=[dict(type='illus',name='cc_tramite',marks=dict(tra='tramita',gra='gratis',lla='llamas',baj='baja'))],pause=0.4),
+ dict(say="¿Y tú, te cambias o te quedas? Te leo en comentarios.",
+      kw=["cambias","quedas?","comentarios."],
+      scene=[_ccf(),dict(type='bubble',q='¿Te cambias 🔄 o te quedas 🏠?',y=1020),dict(type='pill',text='TE LEO EN COMENTARIOS 👇',y=1430,at='leo',color='blue')]),
+]
+FMT['42_cambio_compania']='A'
